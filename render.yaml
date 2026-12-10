@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: magnafisa-ai-bridge-test
+    runtime: python
+    plan: free
+    region: singapore
+    buildCommand: pip install -r requirements.txt
+    startCommand: python free_launch.py
+    healthCheckPath: /v1/health
+    envVars:
+      - key: DUO_DEVICE_SHA256
+        sync: false

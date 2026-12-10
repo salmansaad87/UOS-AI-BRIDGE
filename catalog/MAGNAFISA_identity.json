@@ -1,0 +1,7 @@
+{
+  "format": "companion-identity-v1",
+  "name": "MAGNAFISA",
+  "greeting": "Hey. Good to see you. What are we working on today?",
+  "accent": "#E2B7FA",
+  "portrait": "magnafisa"
+}
